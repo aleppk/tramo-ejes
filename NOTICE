@@ -1,0 +1,13 @@
+TRAMO Ejes
+Copyright 2026 Amador Luengo
+
+El código de TRAMO Ejes se distribuye bajo la Licencia Apache, versión 2.0 (ver LICENSE).
+
+Componentes de terceros incluidos:
+- Fuente Fraunces, Copyright 2018 The Fraunces Project Authors. SIL Open Font License 1.1.
+- Fuente Public Sans, Copyright 2015 The Public Sans Project Authors. SIL Open Font License 1.1.
+  (ver comun/web/fonts/OFL.txt)
+
+«TRAMO» y su logotipo son la marca de Consultoría TRAMO. La licencia Apache 2.0 no concede
+permiso para usar esa marca (apartado 6 de la licencia): si haces una versión derivada,
+cámbiale el nombre y el logotipo.

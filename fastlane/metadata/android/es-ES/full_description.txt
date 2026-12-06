@@ -1,0 +1,19 @@
+¿Sabes en qué punto está de verdad tu negocio? TRAMO Ejes es un autodiagnóstico gratuito para autónomos y pymes que repasa los 5 ejes de cualquier negocio:
+
+• Producto: qué vendes y si de verdad se entiende.
+• Proveedor: de quién dependes y con qué margen.
+• Gestión: cómo te organizas y si eso puede crecer.
+• Escaparate: cómo te ven antes de comprarte.
+• Cliente: quién te compra y si vuelve.
+
+Respondes 30 preguntas sencillas, sin tecnicismos, y en unos minutos tienes tu perfil en un gráfico de radar. Ves tu eje más fuerte, el que más flojea y tres consejos concretos para cada punto débil. Puedes repetirlo más adelante y comparar cómo has avanzado.
+
+• Historial de diagnósticos y comparación con el anterior.
+• Imprime o guarda el resultado en PDF.
+• Funciona sin conexión: la app no tiene permiso de Internet.
+• Sin cuentas, sin anuncios y sin analítica. Tus respuestas se quedan en tu móvil.
+• Código abierto bajo licencia Apache 2.0.
+
+Si quieres, desde la app puedes visitar la web de Consultoría TRAMO o escribir por WhatsApp para revisar el resultado (los enlaces se abren fuera de la app, solo si los pulsas).
+
+El resultado es orientativo y no sustituye un análisis profesional del negocio.

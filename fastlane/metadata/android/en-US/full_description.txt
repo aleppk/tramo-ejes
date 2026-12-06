@@ -1,0 +1,12 @@
+TRAMO Ejes is a free self-assessment for freelancers and small businesses, based on the 5 axes of the TRAMO method: Product, Suppliers, Management, Shop window (how customers see you) and Customer. The interface is in Spanish.
+
+Answer 30 simple questions and get your profile on a radar chart, your strongest and weakest axis and concrete advice for each weak point. Repeat it later and compare your progress.
+
+• History and comparison with the previous assessment.
+• Print or save the result as PDF.
+• Works offline: the app has no Internet permission.
+• No accounts, no ads, no analytics. Your answers stay on your phone.
+• Optional links to the consultancy's website and WhatsApp open outside the app.
+• Open source (Apache 2.0).
+
+The result is for guidance only and does not replace professional advice.

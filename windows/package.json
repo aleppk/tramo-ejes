@@ -1,0 +1,46 @@
+{
+  "name": "tramo-ejes",
+  "productName": "TRAMO Ejes",
+  "version": "1.0.0",
+  "description": "Autodiagnóstico de los 5 ejes de TRAMO para pymes y autónomos",
+  "author": "TRAMO · Amador Luengo",
+  "license": "Apache-2.0",
+  "private": true,
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "dist": "electron-builder --win nsis portable --x64 --publish never"
+  },
+  "devDependencies": {
+    "electron": "45.6.1",
+    "electron-builder": "26.18.0"
+  },
+  "build": {
+    "appId": "com.consultoriatramo.ejes",
+    "productName": "TRAMO Ejes",
+    "copyright": "TRAMO · Amador Luengo y equipo",
+    "directories": { "output": "salida", "buildResources": "recursos" },
+    "files": ["main.js", "preload.js", "web/**/*", "package.json"],
+    "asar": true,
+    "electronLanguages": ["es", "en-US"],
+    "win": {
+      "icon": "recursos/icono.ico",
+      "target": ["nsis", "portable"],
+      "signAndEditExecutable": true
+    },
+    "nsis": {
+      "oneClick": false,
+      "perMachine": false,
+      "allowElevation": false,
+      "allowToChangeInstallationDirectory": true,
+      "createDesktopShortcut": true,
+      "createStartMenuShortcut": true,
+      "shortcutName": "TRAMO Ejes",
+      "installerLanguages": ["es_ES"],
+      "language": "3082",
+      "artifactName": "TRAMO-Ejes-Instalador-${version}.${ext}",
+      "uninstallDisplayName": "TRAMO Ejes"
+    },
+    "portable": { "artifactName": "TRAMO-Ejes-Portable-${version}.${ext}" }
+  }
+}

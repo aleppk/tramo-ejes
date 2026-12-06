@@ -1,0 +1,17 @@
+{
+  "name": "TRAMO Ejes · Autodiagnóstico de los 5 ejes",
+  "short_name": "TRAMO Ejes",
+  "description": "Autodiagnóstico orientativo para pymes y autónomos con los 5 ejes de TRAMO.",
+  "lang": "es-ES",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#F6F4EE",
+  "theme_color": "#041529",
+  "icons": [
+    { "src": "img/icono-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "img/icono-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "img/icono-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" },
+    { "src": "img/icono.svg", "sizes": "any", "type": "image/svg+xml" }
+  ]
+}

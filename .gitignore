@@ -1,0 +1,55 @@
+# ── TRAMO Ejes · .gitignore ───────────────────────────────────────────────
+# Regla de oro: NUNCA subir claves de firma, contraseñas ni binarios.
+
+# Claves y secretos
+*.jks
+*.keystore
+*.p12
+*.pfx
+*.pem
+*.key
+keystore.properties
+local.properties
+clave/
+
+# Binarios y salidas de compilación
+*.apk
+*.aab
+*.idsig
+*.exe
+*.msi
+*.zip
+build/
+.gradle/
+.kotlin/
+.idea/
+*.iml
+node_modules/
+salida/
+/windows/web/
+/android/web-assets/
+
+# Locales
+/eliminar/
+/PROGRESO.md
+
+# De distribucion/ solo se publican la documentación y los scripts
+/distribucion/*
+!/distribucion/LEEME.md
+!/distribucion/android/
+/distribucion/android/*
+!/distribucion/android/construccion/
+/distribucion/android/construccion/*
+!/distribucion/android/construccion/construir.ps1
+!/distribucion/android/construccion/LEEME.md
+!/distribucion/windows/
+/distribucion/windows/*
+!/distribucion/windows/construccion/
+/distribucion/windows/construccion/*
+!/distribucion/windows/construccion/construir.ps1
+!/distribucion/windows/construccion/LEEME.md
+
+# Sistema
+desktop.ini
+Thumbs.db
+.DS_Store

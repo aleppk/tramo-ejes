@@ -1,0 +1,1 @@
+Primera versión: autodiagnóstico de los 5 ejes (Producto, Proveedor, Gestión, Escaparate y Cliente), gráfico de radar, consejos, historial con comparación e impresión en PDF.

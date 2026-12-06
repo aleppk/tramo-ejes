@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>TRAMO Ejes · Autodiagnóstico de los 5 ejes</title>
+<meta name="description" content="Autodiagnóstico orientativo para pymes y autónomos con los 5 ejes de TRAMO: Producto, Proveedor, Gestión, Escaparate y Cliente.">
+<meta name="theme-color" content="#041529">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self'; script-src 'self'; font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'none'">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="img/isotipo.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="img/icono-192.png">
+<link rel="stylesheet" href="css/app.css">
+</head>
+<body>
+<a class="saltar" href="#principal">Saltar al contenido</a>
+<header class="cabecera">
+  <div class="cabecera-in">
+    <button class="marca" type="button" data-accion="inicio" aria-label="TRAMO Ejes, ir al inicio">
+      <svg class="isotipo" viewBox="0 0 100 100" aria-hidden="true"><polygon points="47,14 60,14 33,88 18,88" fill="#FFFFFF"/><polygon points="65,37 89,88 74,88 57,44" fill="#025CD5"/></svg>
+      <span class="marca-txt">TRAMO <span>Ejes</span></span>
+    </button>
+    <nav class="nav" aria-label="Principal">
+      <button type="button" class="nav-btn" data-accion="historial">Historial</button>
+      <button type="button" class="nav-btn" data-accion="acerca">Acerca de</button>
+    </nav>
+  </div>
+</header>
+<main id="principal" tabindex="-1">
+  <noscript><p class="tarjeta">Esta aplicación necesita JavaScript activado.</p></noscript>
+</main>
+<footer class="pie">
+  <p>TRAMO · Consultoría de negocio y gestión de trámites · Amador Luengo y equipo · Benidorm</p>
+  <p>Autodiagnóstico orientativo. Tus respuestas se guardan solo en este dispositivo.</p>
+</footer>
+<div id="aviso-vivo" class="sr" aria-live="polite"></div>
+<script src="js/datos.js"></script>
+<script src="js/radar.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
