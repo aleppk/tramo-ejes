@@ -6,11 +6,13 @@ import android.content.ActivityNotFoundException
 import android.content.Intent
 import android.content.pm.ApplicationInfo
 import android.net.Uri
+import android.os.Build
 import android.os.Bundle
 import android.print.PrintAttributes
 import android.print.PrintManager
 import android.view.View
 import android.view.WindowInsets
+import android.window.OnBackInvokedDispatcher
 import android.webkit.JavascriptInterface
 import android.webkit.WebChromeClient
 import android.webkit.WebResourceRequest
@@ -67,6 +69,11 @@ class MainActivity : Activity() {
             }
         }
         web.addJavascriptInterface(Puente(), "TramoAndroid")
+        // Android 13+ (y obligatorio con targetSdk 36): el gesto/botón Atrás llega por OnBackInvokedCallback;
+        // onBackPressed() ya no se llama. En versiones anteriores sigue valiendo onBackPressed().
+        if (Build.VERSION.SDK_INT >= 33) {
+            onBackInvokedDispatcher.registerOnBackInvokedCallback(OnBackInvokedDispatcher.PRIORITY_DEFAULT) { atras() }
+        }
         if (savedInstanceState != null) web.restoreState(savedInstanceState) else web.loadUrl(inicio)
     }
 
@@ -88,15 +95,19 @@ class MainActivity : Activity() {
         @JavascriptInterface fun imprimir(titulo: String) { runOnUiThread { this@MainActivity.imprimir(titulo) } }
     }
 
-    @Deprecated("Atrás del sistema: primero navega dentro de la app")
-    override fun onBackPressed() {
+    /**
+     * Atrás: primero la pila de pantallas de la web (window.tramoAtras: ejes, historial, etc.);
+     * al llegar al inicio, sale de la app. La web es una sola página, no usa historial del WebView.
+     */
+    private fun atras() {
+        if (!::web.isInitialized) { finish(); return }
         web.evaluateJavascript("(window.tramoAtras && window.tramoAtras()) ? 'si' : 'no'") { r ->
-            if (r?.contains("si") != true) {
-                @Suppress("DEPRECATION")
-                super.onBackPressed()
-            }
+            if (r?.contains("si") != true) finish()
         }
     }
+
+    @Deprecated("Solo Android 12 y anteriores; en 13+ se usa OnBackInvokedCallback")
+    override fun onBackPressed() = atras()
 
     override fun onSaveInstanceState(outState: Bundle) { super.onSaveInstanceState(outState); web.saveState(outState) }
     override fun onDestroy() { (web.parent as? FrameLayout)?.removeView(web); web.destroy(); super.onDestroy() }

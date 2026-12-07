@@ -1,7 +1,7 @@
 {
   "name": "tramo-ejes",
   "productName": "TRAMO Ejes",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Autodiagnóstico de los 5 ejes de TRAMO para pymes y autónomos",
   "author": "TRAMO · Amador Luengo",
   "license": "Apache-2.0",

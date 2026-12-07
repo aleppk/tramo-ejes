@@ -322,7 +322,7 @@
       <p>No hay cuentas ni registro. La aplicación funciona sin conexión y no envía tus respuestas a ningún sitio: se guardan solo en este dispositivo. Puedes borrar cualquier diagnóstico desde el historial.</p>
       <h2>Aviso</h2>
       <p>El resultado es orientativo y depende de tus respuestas. No sustituye un análisis profesional de tu negocio ni asesoramiento legal, fiscal o financiero.</p>
-      <p class="meta">Versión 1.0.0 · TRAMO · Amador Luengo y equipo · Benidorm</p>
+      <p class="meta">Versión 1.0.1 · TRAMO · Amador Luengo y equipo · Benidorm</p>
     </section>
     ${cta()}`;
   }

@@ -1,7 +1,7 @@
 # TRAMO Ejes
 
 Autodiagnóstico orientativo para pymes y autónomos con los 5 ejes de TRAMO: **Producto, Proveedor, Gestión, Escaparate y Cliente**.
-Funciona sin conexión, sin cuentas, y guarda los datos solo en el dispositivo. Versión 1.0.0 (6 de diciembre de 2026).
+Funciona sin conexión, sin cuentas, y guarda los datos solo en el dispositivo. Versión 1.0.1 (7 de diciembre de 2026).
 
 ## Estructura
 

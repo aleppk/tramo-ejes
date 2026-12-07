@@ -1,0 +1,1 @@
+Fixes the Back button and gesture on Android 13 and later: it now returns to the previous in-app screen and only leaves the app at the start screen.

@@ -10,7 +10,7 @@ Estado: **preparada, con dos decisiones pendientes y pendiente de plazo**. No se
 | Recursos con licencia libre | ✅ Fuentes Fraunces y Public Sans con OFL 1.1 (`comun/web/fonts/OFL.txt`); iconos propios |
 | Sin SDK privativos | ✅ Cero dependencias en Android (Electron solo se usa en la versión de Windows, fuera de la receta) |
 | Compilación por línea de comandos sin PowerShell | ✅ `./gradlew assembleRelease` desde `android/`; la tarea Gradle `copiarNucleoWeb` copia `comun/web` a los assets |
-| Versión identificable | ✅ Etiqueta `v1.0.0` (versionCode 1) |
+| Versión identificable | ✅ Etiquetas `v1.0.0` (versionCode 1) y `v1.0.1` (versionCode 2) |
 | Identificador propio | ✅ `com.consultoriatramo.ejes` |
 | «Envoltorio de una web» | ⚠️ Probablemente aceptable: la web va **empaquetada** dentro de la APK (no carga nada de Internet), funciona sin conexión y añade funciones nativas (impresión/PDF, botón Atrás, enlaces externos). La decisión es del revisor. |
 | Ficha Fastlane | ✅ es-ES y en-US · ⚠️ capturas provisionales (ver abajo) |
@@ -56,6 +56,12 @@ Builds:
     subdir: android/app
     gradle:
       - yes
+  - versionName: 1.0.1
+    versionCode: 2
+    commit: v1.0.1
+    subdir: android/app
+    gradle:
+      - yes
     # Si el escáner protestara por el proyecto Electron (no se usa en Android):
     # scandelete:
     #   - windows
@@ -64,8 +70,8 @@ AllowedAPKSigningKeys: f761cffba66855c78419baea912d328b9b677b7471379dbd433119483
 
 AutoUpdateMode: Version
 UpdateCheckMode: Tags
-CurrentVersion: 1.0.0
-CurrentVersionCode: 1
+CurrentVersion: 1.0.1
+CurrentVersionCode: 2
 ```
 
 Categoría: «Money» es la más cercana en la lista de F-Droid para una herramienta de negocio; el revisor puede proponer otra.

@@ -7,7 +7,7 @@ Respondes 30 preguntas sencillas y obtienes tu perfil en un gráfico de radar, t
 - Para **Android**, **Windows** y como **web instalable (PWA)**, con un único núcleo web compartido.
 - Sin cuentas, sin anuncios, sin analítica. Las respuestas se guardan solo en el dispositivo.
 - Android: sin permiso de Internet; la vista web tiene bloqueada la red. Los enlaces (web de TRAMO, WhatsApp) se abren fuera, en el navegador o la app del sistema, solo si el usuario los pulsa.
-- Identificador: `com.consultoriatramo.ejes` · Versión actual: **1.0.0** (versionCode 1) · Android 8.0 o superior.
+- Identificador: `com.consultoriatramo.ejes` · Versión actual: **1.0.1** (versionCode 2) · Android 8.0 o superior.
 
 ## Licencia
 

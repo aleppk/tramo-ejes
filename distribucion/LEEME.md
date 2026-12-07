@@ -1,4 +1,4 @@
-# TRAMO Ejes 1.0.0: cómo instalar
+# TRAMO Ejes: cómo instalar
 
 ## Windows
 - **Instalador**: `windows\TRAMO-Ejes-Instalador-1.0.0.exe`. Se instala solo para tu usuario (no pide permisos de administrador) y crea accesos en el escritorio y en el menú Inicio. Se desinstala desde Configuración → Aplicaciones.
@@ -7,8 +7,8 @@
 - El historial se guarda en `%APPDATA%\TRAMO Ejes` (instalador y portable comparten historial).
 
 ## Android
-- **APK**: `android\TRAMO-Ejes-1.0.0.apk`. Pásala al móvil y ábrela (hay que permitir «instalar apps de origen desconocido» para el gestor de archivos). Android 8.0 o superior.
-- **AAB**: `android\TRAMO-Ejes-1.0.0.aab`. Es el formato que pide Google Play; no se instala directamente.
+- **APK**: `android\TRAMO-Ejes-1.0.1.apk`. Pásala al móvil y ábrela (hay que permitir «instalar apps de origen desconocido» para el gestor de archivos). Android 8.0 o superior.
+- **AAB**: `android\TRAMO-Ejes-1.0.1.aab`. Es el formato que pide Google Play; no se instala directamente.
 - La clave de firma está en `android\construccion\clave\`. **Haz una copia de esa carpeta fuera del PC.** Sin ella no podrás actualizar la app.
 
 ## Web (PWA)
